@@ -22,10 +22,11 @@ I build practical security labs and publish reproducible investigations, annotat
 | :--- | :--- |
 | **[LAB-001 — Network Traffic Analysis with Wireshark](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/network-security/LAB-001-wireshark)** | 49,452-packet capture; 10 evidence screenshots. Protocol filtering, packet dissection, TCP stream analysis and diagnostic-event triage. |
 | **[LAB-002 — Network Traffic Analysis with tcpdump](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/network-security/LAB-002-tcpdump)** | 58-packet saved capture; 12 core exercises and 18 evidence screenshots. BPF filters, TCP flag masks, manual DNS decoding, TLS handshake metadata and local SHA-256 evidence verification. |
+| **[LAB-003 — Dark Matter: RSA Cryptanalysis & Ransomware Recovery](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/cryptography/LAB-003-dark-matter)** | Recovered a weak 128-bit RSA private exponent using FactorDB and Bash/Python; simulated ransomware decryption confirmed. |
 
 [Browse all lab reports, evidence and command references →](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook)
 
-These are guided, authorized home-lab exercises, not production incident investigations. Reports distinguish observed evidence from unverified hypotheses.
+These are guided, authorized training and home-lab exercises, not production incident investigations. Reports distinguish observed evidence from unverified hypotheses.
 
 ## Technical skills
 
