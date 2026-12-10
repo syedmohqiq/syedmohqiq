@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/security-profile.svg" alt="Syed Mohqiq Hussain — Security Operations, Network Analysis and Digital Forensics. Open to SOC Analyst L1 opportunities." width="100%">
+  <img src="assets/cybersecurity_portfolio_shield_banner.png" alt="Syed Mohqiq Hussain — Security Operations, Network Analysis and Digital Forensics. Open to SOC Analyst L1 opportunities." width="100%">
 </p>
 
 <p align="center">
