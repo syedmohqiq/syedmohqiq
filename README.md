@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://mohqiq.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook">Cybersecurity Lab Notebook</a> &nbsp;·&nbsp;
+  <a href="https://github.com/syedmohqiq/cybersecurity-lab-notebook">Cybersecurity Lab Notebook</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/syedmohqiq/">LinkedIn</a>
 </p>
 
@@ -20,11 +20,11 @@ I build practical security labs and publish reproducible investigations, annotat
 
 | Project | Evidence and outcomes |
 | :--- | :--- |
-| **[LAB-001 — Network Traffic Analysis with Wireshark](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/network-security/LAB-001-wireshark)** | 49,452-packet capture; 10 evidence screenshots. Protocol filtering, packet dissection, TCP stream analysis and diagnostic-event triage. |
-| **[LAB-002 — Network Traffic Analysis with tcpdump](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/network-security/LAB-002-tcpdump)** | 58-packet saved capture; 12 core exercises and 18 evidence screenshots. BPF filters, TCP flag masks, manual DNS decoding, TLS handshake metadata and local SHA-256 evidence verification. |
-| **[LAB-003 — Dark Matter: RSA Cryptanalysis & Ransomware Recovery](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/cryptography/LAB-003-dark-matter)** | Recovered a weak 128-bit RSA private exponent using FactorDB and Bash/Python; simulated ransomware decryption confirmed. |
+| **[LAB-001 — Network Traffic Analysis with Wireshark](https://github.com/syedmohqiq/cybersecurity-lab-notebook/tree/main/network-security/LAB-001-wireshark)** | 49,452-packet capture; 10 evidence screenshots. Protocol filtering, packet dissection, TCP stream analysis and diagnostic-event triage. |
+| **[LAB-002 — Network Traffic Analysis with tcpdump](https://github.com/syedmohqiq/cybersecurity-lab-notebook/tree/main/network-security/LAB-002-tcpdump)** | 58-packet saved capture; 12 core exercises and 18 evidence screenshots. BPF filters, TCP flag masks, manual DNS decoding, TLS handshake metadata and local SHA-256 evidence verification. |
+| **[LAB-003 — Dark Matter: RSA Cryptanalysis & Ransomware Recovery](https://github.com/syedmohqiq/cybersecurity-lab-notebook/tree/main/cryptography/LAB-003-dark-matter)** | Recovered a weak 128-bit RSA private exponent using FactorDB and Bash/Python; simulated ransomware decryption confirmed. |
 
-[Browse all lab reports, evidence and command references →](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook)
+[Browse all lab reports, evidence and command references →](https://github.com/syedmohqiq/cybersecurity-lab-notebook)
 
 These are guided, authorized training and home-lab exercises, not production incident investigations. Reports distinguish observed evidence from unverified hypotheses.
 
@@ -57,7 +57,7 @@ Previously a User Acquisition Specialist at IconPeak (May 2024 – July 2026), w
 
 ## Connect
 
-**[Portfolio website](https://mohqiq.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/syedmohqiq/)** · **[GitHub lab notebook](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook)**
+**[Portfolio website](https://mohqiq.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/syedmohqiq/)** · **[GitHub lab notebook](https://github.com/syedmohqiq/cybersecurity-lab-notebook)**
 
 ---
 
