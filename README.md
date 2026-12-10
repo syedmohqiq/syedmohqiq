@@ -1,16 +1,63 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/security-profile.svg" alt="Syed Mohqiq Hussain — Security Operations, Network Analysis and Digital Forensics. Open to SOC Analyst L1 opportunities." width="100%">
+</p>
 
-<!--
-**mohaqiqrizvi/mohaqiqrizvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://mohqiq.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook">Cybersecurity Lab Notebook</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/syedmohqiq/">LinkedIn</a>
+</p>
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm transitioning from data-driven technology operations into **Security Operations (SOC Analyst L1)**. My background in telemetry analysis, anomaly investigation, performance monitoring and technical troubleshooting informs how I approach security problems: establish context, inspect evidence, test assumptions and document findings.
+
+I build practical security labs and publish reproducible investigations, annotated evidence and technical findings. My current focus is network analysis, defensive security, log analysis and incident response.
+
+**Open to SOC Analyst L1, Junior Cybersecurity Analyst and Security Operations opportunities.**
+
+## Featured investigations
+
+| Project | Evidence and outcomes |
+| :--- | :--- |
+| **[LAB-001 — Network Traffic Analysis with Wireshark](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/network-security/LAB-001-wireshark)** | 49,452-packet capture; 10 evidence screenshots. Protocol filtering, packet dissection, TCP stream analysis and diagnostic-event triage. |
+| **[LAB-002 — Network Traffic Analysis with tcpdump](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook/tree/main/network-security/LAB-002-tcpdump)** | 58-packet saved capture; 12 core exercises and 18 evidence screenshots. BPF filters, TCP flag masks, manual DNS decoding, TLS handshake metadata and local SHA-256 evidence verification. |
+
+[Browse all lab reports, evidence and command references →](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook)
+
+These are guided, authorized home-lab exercises, not production incident investigations. Reports distinguish observed evidence from unverified hypotheses.
+
+## Technical skills
+
+| Area | Tools and knowledge |
+| :--- | :--- |
+| **Network analysis** | Wireshark, tcpdump, PCAP, TCP/IP, DNS, ARP, HTTP, TLS, BPF filters |
+| **Operating systems & labs** | Kali Linux, Ubuntu, Windows fundamentals, Active Directory fundamentals, VirtualBox |
+| **Security testing** | Nmap, Burp Suite, Metasploit, John the Ripper, OWASP Top 10 fundamentals |
+| **Scripting** | Bash and Python fundamentals |
+| **Defensive security training** | SOC workflows, SIEM concepts, log analysis, incident response and digital forensics fundamentals |
+
+## Training and education
+
+- **Harvard CS50 — Introduction to Cybersecurity:** completed coursework
+- **TryHackMe — Pre-Security:** completed learning path
+- **TryHackMe — Cyber Security 101:** completed learning path
+- **TuteDude — Cybersecurity Training Program:** ongoing training
+- **MBA, Finance & Marketing** — Central University of Kashmir
+- **B.Com, Accounting & Taxation** — University of Kashmir
+
+## What I'm building next
+
+My next projects will focus on password security auditing, Windows event logs, Sysmon and SIEM monitoring, phishing investigation, detection rules and incident response. These are planned projects, not claims of completed investigations or professional SOC experience.
+
+## Professional background
+
+Previously a User Acquisition Specialist at IconPeak (May 2024 – July 2026), working with high-volume performance data, technical troubleshooting and operational analysis. I'm applying those transferable analytical skills to cybersecurity through structured learning and practical security investigations.
+
+## Connect
+
+**[Portfolio website](https://mohqiq.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/syedmohqiq/)** · **[GitHub lab notebook](https://github.com/mohaqiqrizvi/cybersecurity-lab-notebook)**
+
+---
+
+<p align="center"><sub>Evidence over assumptions. Continuous learning. Responsible security practice.</sub></p>

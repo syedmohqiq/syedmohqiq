@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Syed Mohqiq Hussain — Security Operations and Network Analysis</title>
+<desc id="desc">Open to SOC Analyst L1 and junior cybersecurity opportunities.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e2e"/><stop offset="1" stop-color="#0d1117"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8bb9ed" stroke-opacity=".065"/></pattern></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<path d="M0 269H1200" stroke="#6da8eb" stroke-opacity=".22"/><rect x="42" y="42" width="5" height="36" rx="2" fill="#82b6f5"/>
+<circle cx="69" cy="59" r="5" fill="#68d5a4"/><text x="84" y="65" font-family="monospace" font-size="15" letter-spacing="2" fill="#68d5a4">OPEN TO OPPORTUNITIES</text>
+<g fill="none" stroke="#82b6f5" stroke-opacity=".22" stroke-width="2"><path d="M1060 53l57 22v48c0 34-25 55-57 72-32-17-57-38-57-72V75z"/><path d="M1038 121l15 15 30-35"/></g>
+<text x="60" y="143" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" fill="#f0f4fa">Syed Mohqiq Hussain</text>
+<text x="62" y="185" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#a4c9f4">Security Operations / Network Analysis / Digital Forensics</text>
+<text x="62" y="234" font-family="monospace" font-size="16" letter-spacing="1.7" fill="#a0afc2">INVESTIGATE  /  ANALYZE  /  DOCUMENT  /  DEFEND</text>
+<text x="60" y="288" font-family="monospace" font-size="11" letter-spacing="1.5" fill="#93a7bf">SECURITY CASEBOOK</text><text x="1140" y="288" text-anchor="end" font-family="monospace" font-size="11" fill="#93a7bf">SOC L1 CANDIDATE</text>
+</svg>
