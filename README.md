@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://mohqiq.vercel.app">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://github.com/syedmohqiq/cybersecurity-lab-notebook">Cybersecurity Lab Notebook</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/syedmohqiq/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/syedmohqiq/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://tryhackme.com/p/syedmohqiq">TryHackMe</a>
 </p>
 
 ## About me
@@ -57,7 +58,7 @@ Previously a User Acquisition Specialist at IconPeak (May 2024 – July 2026), w
 
 ## Connect
 
-**[Portfolio website](https://mohqiq.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/syedmohqiq/)** · **[GitHub lab notebook](https://github.com/syedmohqiq/cybersecurity-lab-notebook)**
+**[Portfolio website](https://mohqiq.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/syedmohqiq/)** · **[GitHub lab notebook](https://github.com/syedmohqiq/cybersecurity-lab-notebook)** · **[TryHackMe profile](https://tryhackme.com/p/syedmohqiq)**
 
 ---
 
