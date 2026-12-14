@@ -24,10 +24,11 @@ I build practical security labs and publish reproducible investigations, annotat
 | **[LAB-001 — Network Traffic Analysis with Wireshark](https://github.com/syedmohqiq/cybersecurity-lab-notebook/tree/main/network-security/LAB-001-wireshark)** | 49,452-packet capture; 10 evidence screenshots. Protocol filtering, packet dissection, TCP stream analysis and diagnostic-event triage. |
 | **[LAB-002 — Network Traffic Analysis with tcpdump](https://github.com/syedmohqiq/cybersecurity-lab-notebook/tree/main/network-security/LAB-002-tcpdump)** | 58-packet saved capture; 12 core exercises and 18 evidence screenshots. BPF filters, TCP flag masks, manual DNS decoding, TLS handshake metadata and local SHA-256 evidence verification. |
 | **[LAB-003 — Dark Matter: RSA Cryptanalysis & Ransomware Recovery](https://github.com/syedmohqiq/cybersecurity-lab-notebook/tree/main/cryptography/LAB-003-dark-matter)** | Recovered a weak 128-bit RSA private exponent using FactorDB and Bash/Python; simulated ransomware decryption confirmed. |
+| **[LAB-004 — Web Security Hardening & Automated CSP Validation](https://github.com/syedmohqiq/cybersecurity-lab-notebook/tree/main/web-security/LAB-004-security-header-hardening)** | Improved my deployed portfolio from D to A+; remediated five missing response headers and implemented automated SHA-256 CSP validation with a successful GitHub Actions run. |
 
 [Browse all lab reports, evidence and command references →](https://github.com/syedmohqiq/cybersecurity-lab-notebook)
 
-These are guided, authorized training and home-lab exercises, not production incident investigations. Reports distinguish observed evidence from unverified hypotheses.
+These projects include guided, authorized training, home-lab exercises and a security configuration assessment of my own deployed website; they are not production incident investigations. Reports distinguish observed evidence from unverified hypotheses.
 
 ## Technical skills
 
@@ -37,6 +38,7 @@ These are guided, authorized training and home-lab exercises, not production inc
 | **Operating systems & labs** | Kali Linux, Ubuntu, Windows fundamentals, Active Directory fundamentals, VirtualBox |
 | **Security testing** | Nmap, Burp Suite, Metasploit, John the Ripper, OWASP Top 10 fundamentals |
 | **Scripting** | Bash and Python fundamentals |
+| **Web hardening & DevSecOps** | HTTP security headers, hash-based CSP, Vercel configuration, GitHub Actions validation |
 | **Defensive security training** | SOC workflows, SIEM concepts, log analysis, incident response and digital forensics fundamentals |
 
 ## Training and education
