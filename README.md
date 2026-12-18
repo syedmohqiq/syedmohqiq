@@ -43,6 +43,10 @@ These projects include guided, authorized training, home-lab exercises and a sec
 
 ## Training and education
 
+<p align="center">
+  <a href="https://tryhackme.com/p/syedmohqiq"><img src="https://cdn-images.tryhackme.com/public-profile/syedmohqiq/badge-dark-860230dbfba9.png" alt="syedmohqiq’s TryHackMe badge" width="400"></a>
+</p>
+
 - **Harvard CS50 — Introduction to Cybersecurity:** completed coursework
 - **TryHackMe — Pre-Security:** completed learning path
 - **TryHackMe — Cyber Security 101:** completed learning path
