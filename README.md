@@ -6,16 +6,15 @@
   <a href="https://mohqiq.vercel.app">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://github.com/syedmohqiq/cybersecurity-lab-notebook">Cybersecurity Lab Notebook</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/syedmohqiq/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://tryhackme.com/p/syedmohqiq">TryHackMe</a>
+  <a href="https://tryhackme.com/p/syedmohqiq">TryHackMe</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@syedmohqiq">Medium</a>
 </p>
 
 ## About me
 
-I'm transitioning from data-driven technology operations into **Security Operations (SOC Analyst L1)**. My background in telemetry analysis, anomaly investigation, performance monitoring and technical troubleshooting informs how I approach security problems: establish context, inspect evidence, test assumptions and document findings.
+Technology operations professional transitioning into **Security Operations (SOC Analyst L1)**, with experience in event telemetry, anomaly investigation and technical troubleshooting.
 
-I build practical security labs and publish reproducible investigations, annotated evidence and technical findings. My current focus is network analysis, defensive security, log analysis and incident response.
-
-**Open to SOC Analyst L1, Junior Cybersecurity Analyst and Security Operations opportunities.**
+**Open to SOC Analyst L1, Junior Cybersecurity Analyst and Security Operations opportunities.** My portfolio currently contains four published, evidence-backed investigations. I'm developing practical defensive security skills through structured training and isolated labs.
 
 ## Featured investigations
 
@@ -41,16 +40,20 @@ These projects include guided, authorized training, home-lab exercises and a sec
 | **Web hardening & DevSecOps** | HTTP security headers, hash-based CSP, Vercel configuration, GitHub Actions validation |
 | **Defensive security training** | SOC workflows, SIEM concepts, log analysis, incident response and digital forensics fundamentals |
 
-## Training and education
+## Training and credentials
 
 <p align="center">
   <a href="https://tryhackme.com/p/syedmohqiq"><img src="https://cdn-images.tryhackme.com/public-profile/syedmohqiq/badge-dark-860230dbfba9.png" alt="syedmohqiq’s TryHackMe badge" width="400"></a>
 </p>
 
-- **Harvard CS50 — Introduction to Cybersecurity:** completed coursework
-- **TryHackMe — Pre-Security:** completed learning path
+- **Harvard CS50 — Introduction to Cybersecurity:** [certificate](https://certificates.cs50.io/078668cd-ef00-4fc4-bf20-fb5770acf789.pdf?size=letter)
+- **TryHackMe — Pre-Security:** [certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-ASNHCA6VRG.pdf)
 - **TryHackMe — Cyber Security 101:** completed learning path
+- **TryHackMe — Security Analyst Level 1:** next focus / preparation
 - **TuteDude — Cybersecurity Training Program:** ongoing training
+
+**Education**
+
 - **MBA, Finance & Marketing** — Central University of Kashmir
 - **B.Com, Accounting & Taxation** — University of Kashmir
 
@@ -64,7 +67,7 @@ Previously a User Acquisition Specialist at IconPeak (May 2024 – July 2026), w
 
 ## Connect
 
-**[Portfolio website](https://mohqiq.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/syedmohqiq/)** · **[GitHub lab notebook](https://github.com/syedmohqiq/cybersecurity-lab-notebook)** · **[TryHackMe profile](https://tryhackme.com/p/syedmohqiq)**
+**[Medium articles](https://medium.com/@syedmohqiq)** · **[Portfolio website](https://mohqiq.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/syedmohqiq/)** · **[GitHub lab notebook](https://github.com/syedmohqiq/cybersecurity-lab-notebook)** · **[TryHackMe profile](https://tryhackme.com/p/syedmohqiq)**
 
 ---
 
