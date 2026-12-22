@@ -47,8 +47,8 @@ These projects include guided, authorized training, home-lab exercises and a sec
 </p>
 
 - **Harvard CS50 — Introduction to Cybersecurity:** [certificate](https://certificates.cs50.io/078668cd-ef00-4fc4-bf20-fb5770acf789.pdf?size=letter)
-- **TryHackMe — Pre-Security:** [certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-ASNHCA6VRG.pdf)
-- **TryHackMe — Cyber Security 101:** completed learning path
+- **TryHackMe — Pre-Security:** [certificate](https://tryhackme.com/certificate/THM-ASNHCA6VRG)
+- **TryHackMe — Cyber Security 101:** [certificate](https://tryhackme.com/certificate/THM-JAMW0SHCBJ)
 - **TryHackMe — Security Analyst Level 1:** next focus / preparation
 - **TuteDude — Cybersecurity Training Program:** ongoing training
 
